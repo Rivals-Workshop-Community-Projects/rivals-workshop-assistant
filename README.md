@@ -16,7 +16,7 @@ Docs site: [rivalslib.com/assistant](https://rivalslib.com/assistant/)
 * **Shared function library.** Rivals works on a subset of GML which doesn't allow importing, leading most modders to avoid functions entirely, and others to rely on updating copy-pasted helpers. The Assistant finds which functions and constants each script uses from a standard library and user library, and copies their definitions in automatically, and removes the definition when it's no longer required.
 * **Large new standard library**. I wrote an extensive collection of helpers. A variable sized list memory safe list and efficient datatype. A random library that didn't require user bookkeeping and couldn't cause desyncs. Many short-hands to reduce common code constructs. Safe versions of functions that could cause desyncs or crashes. Constants with interpretable names rather than indices.
 * **Code generation.** Common boilerplate, such as loops over arrays, is written for you from a short marker.
-* **Placeholder assets.** Referencing a shape like `red\_circle\_20` that doesn't exist yet makes the Assistant draw it, so projectiles and other objects can be tested before any art exists.
+* **Placeholder assets.** Referencing a shape like `red_circle_20` that doesn't exist yet makes the Assistant draw it, so projectiles and other objects can be tested before any art exists.
 * **Warnings.** Common mistakes and potentially dangerous code are flagged with warning comments as you work. Can be fully disabled in config, along with many other settings.
 * **Self-updating.** The tool and its library keep themselves up to date, by default.
 
